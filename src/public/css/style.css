@@ -1,0 +1,4 @@
+body { background: #f6f7fb; }
+.table-hover tbody tr { cursor: pointer; }
+.card { border: 0; }
+.card .table thead th { white-space: nowrap; }
